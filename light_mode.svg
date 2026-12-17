@@ -141,26 +141,26 @@ text, tspan {white-space: pre;}
 <clipPath id="barClip"><rect x="14" y="332" width="288" height="9" rx="4.5"/></clipPath>
 <rect x="14" y="332" width="288" height="9" rx="4.5" fill="#eaeef2"/>
 <g clip-path="url(#barClip)">
-<rect x="14.00" y="332" width="130.97" height="9" fill="#3178c6"/>
-<rect x="144.97" y="332" width="63.54" height="9" fill="#3572A5"/>
-<rect x="208.51" y="332" width="25.39" height="9" fill="#663399"/>
-<rect x="233.90" y="332" width="18.78" height="9" fill="#e34c26"/>
-<rect x="252.68" y="332" width="17.22" height="9" fill="#f1e05a"/>
-<rect x="269.90" y="332" width="32.10" height="9" fill="#8b949e"/>
+<rect x="14.00" y="332" width="128.23" height="9" fill="#3178c6"/>
+<rect x="142.23" y="332" width="63.16" height="9" fill="#3572A5"/>
+<rect x="205.39" y="332" width="24.86" height="9" fill="#663399"/>
+<rect x="230.25" y="332" width="23.38" height="9" fill="#e34c26"/>
+<rect x="253.64" y="332" width="16.86" height="9" fill="#f1e05a"/>
+<rect x="270.50" y="332" width="31.50" height="9" fill="#8b949e"/>
 </g>
 <g font-size="10.5px" fill="#24292f">
 <circle cx="18" cy="356" r="4" fill="#3178c6"/>
-<text x="28" y="360">TypeScript <tspan class="cc">45.5%</tspan></text>
+<text x="28" y="360">TypeScript <tspan class="cc">44.5%</tspan></text>
 <circle cx="168" cy="356" r="4" fill="#3572A5"/>
-<text x="178" y="360">Python <tspan class="cc">22.1%</tspan></text>
+<text x="178" y="360">Python <tspan class="cc">21.9%</tspan></text>
 <circle cx="18" cy="376" r="4" fill="#663399"/>
-<text x="28" y="380">CSS <tspan class="cc">8.8%</tspan></text>
+<text x="28" y="380">CSS <tspan class="cc">8.6%</tspan></text>
 <circle cx="168" cy="376" r="4" fill="#e34c26"/>
-<text x="178" y="380">HTML <tspan class="cc">6.5%</tspan></text>
+<text x="178" y="380">HTML <tspan class="cc">8.1%</tspan></text>
 <circle cx="18" cy="396" r="4" fill="#f1e05a"/>
-<text x="28" y="400">JavaScript <tspan class="cc">6.0%</tspan></text>
+<text x="28" y="400">JavaScript <tspan class="cc">5.9%</tspan></text>
 <circle cx="168" cy="396" r="4" fill="#8b949e"/>
-<text x="178" y="400">Other <tspan class="cc">11.1%</tspan></text>
+<text x="178" y="400">Other <tspan class="cc">10.9%</tspan></text>
 </g>
 <text x="318" y="62" fill="#24292f">
 <tspan x="318" y="62">Ai-engineer@vim719</tspan> ────────────────────────────────────────────
@@ -171,8 +171,8 @@ text, tspan {white-space: pre;}
 <tspan x="318" y="206" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Frameworks</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">Next.js, Flutter, Serverpod, Three.js</tspan>
 <tspan x="318" y="230" class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Claude, Gemini, MCP, ComfyUI, Nimble</tspan>
 <tspan x="318" y="278">─ GitHub Stats</tspan> ────────────────────────────────────────────────
-<tspan x="318" y="302" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">22</tspan> | <tspan class="key">PRs Merged</tspan>:<tspan class="cc" id="pr_data_dots"> .............................. </tspan><tspan class="value" id="pr_data">4</tspan>
-<tspan x="318" y="326" class="cc">. </tspan><tspan class="key">Contributions (1y)</tspan>:<tspan class="cc" id="contribution_data_dots"> .... </tspan><tspan class="value" id="contribution_data">370</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ................. </tspan><tspan class="value" id="follower_data">1</tspan>
-<tspan x="318" y="350" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ............ </tspan><tspan class="value" id="loc_data">1,375,798</tspan> (<tspan class="addColor" id="loc_add">1,386,689</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">10,891</tspan><tspan class="delColor">--</tspan>)
+<tspan x="318" y="302" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">23</tspan> | <tspan class="key">PRs Merged</tspan>:<tspan class="cc" id="pr_data_dots"> .............................. </tspan><tspan class="value" id="pr_data">4</tspan>
+<tspan x="318" y="326" class="cc">. </tspan><tspan class="key">Contributions (1y)</tspan>:<tspan class="cc" id="contribution_data_dots"> .... </tspan><tspan class="value" id="contribution_data">373</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ................. </tspan><tspan class="value" id="follower_data">1</tspan>
+<tspan x="318" y="350" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ............ </tspan><tspan class="value" id="loc_data">1,378,796</tspan> (<tspan class="addColor" id="loc_add">1,389,687</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">10,891</tspan><tspan class="delColor">--</tspan>)
 </text>
 </svg>
